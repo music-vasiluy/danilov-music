@@ -1,5 +1,19 @@
 [
   {
+    "id": "tg-1000",
+    "title": "Новогодняя (версия 3)",
+    "performer": null,
+    "date": "2026-12-27T01:26:54.000Z",
+    "duration": 208,
+    "media": "audio",
+    "audio": "audio/1000-novogodnyaya.mp3",
+    "audio_missing": null,
+    "cover": null,
+    "text": null,
+    "tg_link": "https://t.me/Danilov_Vasilii_music/1000",
+    "message_id": 1000
+  },
+  {
     "id": "tg-996",
     "title": "Поб со мной ещё немного",
     "performer": null,
